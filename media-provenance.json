@@ -1,0 +1,288 @@
+{
+  "version": "1.2.0",
+  "updated": "2026-11-12",
+  "appId": "6801398367",
+  "source": "Approved 1.2.0 R24 video, R31 Duo and previously uploaded iPhone/Mac screenshot campaigns",
+  "liveVersionState": {
+    "IOS": "READY_FOR_SALE",
+    "MAC_OS": "READY_FOR_SALE"
+  },
+  "locale": "en-US",
+  "assets": [
+    {
+      "file": "assets/release-1.2/iphone-1.webp",
+      "source": "build/marketing-production-20261029/zh-Hans/delivery/global/assets/en-US/ios/iphone_6_9/slide-1.png",
+      "sourceSHA256": "37d6c242125d5d639b22bb42c54a5616642d80b7ac87c6c17056540c290277b4",
+      "sha256": "e5e234c346da31833967e816522339a8317bd2d9bea08b147d04bf6141e57871",
+      "bytes": 93252,
+      "transformation": {
+        "format": "WebP",
+        "width": 880,
+        "quality": 92,
+        "crop": false,
+        "contentRetouched": false
+      }
+    },
+    {
+      "file": "assets/release-1.2/iphone-2.webp",
+      "source": "build/marketing-production-20261029/zh-Hans/delivery/global/assets/en-US/ios/iphone_6_9/slide-2.png",
+      "sourceSHA256": "89e74e88c9cd63e2df2023aa913ab1f9f57182cbc512780722691399e85b363a",
+      "sha256": "1f7fa4e93eb32812497b357882c04baa2de846e6d87db1df62c6913018be5eb0",
+      "bytes": 62104,
+      "transformation": {
+        "format": "WebP",
+        "width": 880,
+        "quality": 92,
+        "crop": false,
+        "contentRetouched": false
+      }
+    },
+    {
+      "file": "assets/release-1.2/iphone-3.webp",
+      "source": "build/marketing-production-20261029/zh-Hans/delivery/global/assets/en-US/ios/iphone_6_9/slide-3.png",
+      "sourceSHA256": "d061e3753280beda945542524f94f8db10fdaba3278ea0c8dd556edacb4888be",
+      "sha256": "214f9bd4f9959be7b972815f547096dbf3fd2918ae7d66109d9069fc4dfc02b9",
+      "bytes": 99408,
+      "transformation": {
+        "format": "WebP",
+        "width": 880,
+        "quality": 92,
+        "crop": false,
+        "contentRetouched": false
+      }
+    },
+    {
+      "file": "assets/release-1.2/iphone-4.webp",
+      "source": "build/marketing-production-20261029/zh-Hans/delivery/global/assets/en-US/ios/iphone_6_9/slide-4.png",
+      "sourceSHA256": "1aec90de304869480ac25430ee8c5ce7609ce5b5913bbcec84c1df93fe64f0b3",
+      "sha256": "20d71bbca675e3c6ed0479c8a561a63e2aede10002c9c8a1dc9aef25852e717b",
+      "bytes": 112766,
+      "transformation": {
+        "format": "WebP",
+        "width": 880,
+        "quality": 92,
+        "crop": false,
+        "contentRetouched": false
+      }
+    },
+    {
+      "file": "assets/release-1.2/iphone-5.webp",
+      "source": "build/marketing-production-20261029/zh-Hans/delivery/global/assets/en-US/ios/iphone_6_9/slide-5.png",
+      "sourceSHA256": "b6aee0b71b0e98934fb1d2a18498df8b4f71aa8e23f961dbc8e231230952cbc8",
+      "sha256": "59a247ac7916d5bceda239bf12aa181acbfdaa336525ca6218effba77c7eff70",
+      "bytes": 89342,
+      "transformation": {
+        "format": "WebP",
+        "width": 880,
+        "quality": 92,
+        "crop": false,
+        "contentRetouched": false
+      }
+    },
+    {
+      "file": "assets/release-1.2/iphone-6.webp",
+      "source": "build/marketing-production-20261029/zh-Hans/delivery/global/assets/en-US/ios/iphone_6_9/slide-6.png",
+      "sourceSHA256": "ba332c5f3ee2a08231a452a7a05eb6b38406e82784b6589d3a78ce982f74d99e",
+      "sha256": "79b37c9b5ab5db5e6e7da3a2615f34f4c3cf7fd2fce9785a803ae5ea88680798",
+      "bytes": 97380,
+      "transformation": {
+        "format": "WebP",
+        "width": 880,
+        "quality": 92,
+        "crop": false,
+        "contentRetouched": false
+      }
+    },
+    {
+      "file": "assets/release-1.2/iphone-7.webp",
+      "source": "build/marketing-production-20261029/zh-Hans/delivery/global/assets/en-US/ios/iphone_6_9/slide-7.png",
+      "sourceSHA256": "6652b1690f71386b7aa662ae606eff44a7c84a797c146435b516693119da4428",
+      "sha256": "c1c727603155f6f1fd8db6bdc9c9b24a09d1bdd19a9a0cfaab58324f49c27d68",
+      "bytes": 65346,
+      "transformation": {
+        "format": "WebP",
+        "width": 880,
+        "quality": 92,
+        "crop": false,
+        "contentRetouched": false
+      }
+    },
+    {
+      "file": "assets/release-1.2/iphone-8.webp",
+      "source": "build/marketing-production-20261029/zh-Hans/delivery/global/assets/en-US/ios/iphone_6_9/slide-8.png",
+      "sourceSHA256": "45fa8ef1cbfff35d095c95c1f6570fd987900c11160fcd505ebfdbc4b68f46f9",
+      "sha256": "d96507f8778ace9bc7989f1867a2f831b62c42e05bdae58ad24c5373cc0568ff",
+      "bytes": 83460,
+      "transformation": {
+        "format": "WebP",
+        "width": 880,
+        "quality": 92,
+        "crop": false,
+        "contentRetouched": false
+      }
+    },
+    {
+      "file": "assets/release-1.2/mac-1.webp",
+      "source": "build/marketing-production-20261029/zh-Hans/delivery/global/assets/en-US/mac/slide-1.png",
+      "sourceSHA256": "bc38b8c9a24da8113c6ff2e40dba9806e629f57e0aba46968a4c32fba3d29255",
+      "sha256": "09f87a7e74e8e41619d9627dde34b5338fdc4d9da8a40235d95bdc3d6b2a60bc",
+      "bytes": 68404,
+      "transformation": {
+        "format": "WebP",
+        "width": 1920,
+        "quality": 92,
+        "crop": false,
+        "contentRetouched": false
+      }
+    },
+    {
+      "file": "assets/release-1.2/mac-2.webp",
+      "source": "build/marketing-production-20261029/zh-Hans/delivery/global/assets/en-US/mac/slide-2.png",
+      "sourceSHA256": "ab0cd0281b8ebec042e52d025e7a9e1497bc649622aaddf63ac1d729fe93cfeb",
+      "sha256": "96c80533418e08eeb6d94cb33f30d6ec83ebb3f899f11e91409717ec62fed7e8",
+      "bytes": 67456,
+      "transformation": {
+        "format": "WebP",
+        "width": 1920,
+        "quality": 92,
+        "crop": false,
+        "contentRetouched": false
+      }
+    },
+    {
+      "file": "assets/release-1.2/mac-3.webp",
+      "source": "build/marketing-production-20261029/zh-Hans/delivery/global/assets/en-US/mac/slide-3.png",
+      "sourceSHA256": "818a67039039be07e51aeff164c2741110fbf323fe926d51250ec70999e73858",
+      "sha256": "0724b1d367ed8367f02c42262a1e395c7eaeaf90dedd1f8c5985a58df580e1dd",
+      "bytes": 68864,
+      "transformation": {
+        "format": "WebP",
+        "width": 1920,
+        "quality": 92,
+        "crop": false,
+        "contentRetouched": false
+      }
+    },
+    {
+      "file": "assets/release-1.2/mac-4.webp",
+      "source": "build/marketing-production-20261029/zh-Hans/delivery/global/assets/en-US/mac/slide-4.png",
+      "sourceSHA256": "1df62fdd301eac50373243d2ad044c735e42aa7d6a8ab5d572d7bda79096e833",
+      "sha256": "f99933e6c10c55e857137aac71cb15a6a75cdaeb25d37760b65d5867b0bac11d",
+      "bytes": 106890,
+      "transformation": {
+        "format": "WebP",
+        "width": 1920,
+        "quality": 92,
+        "crop": false,
+        "contentRetouched": false
+      }
+    },
+    {
+      "file": "assets/release-1.2/mac-5.webp",
+      "source": "build/marketing-production-20261029/zh-Hans/delivery/global/assets/en-US/mac/slide-5.png",
+      "sourceSHA256": "d66ec9dec16fbd134dbb65c5348c7142c66d3a54ec54e7f49fd21a1bc7082c50",
+      "sha256": "18c283e927d56b7dd82bf92641ec10e8e25b714f7f600f6d78eeb4718acceddb",
+      "bytes": 69650,
+      "transformation": {
+        "format": "WebP",
+        "width": 1920,
+        "quality": 92,
+        "crop": false,
+        "contentRetouched": false
+      }
+    },
+    {
+      "file": "assets/release-1.2/mac-6.webp",
+      "source": "build/marketing-production-20261029/zh-Hans/delivery/global/assets/en-US/mac/slide-6.png",
+      "sourceSHA256": "f189b0c43154df11816a3df245315578e26df542cb0416cda840d989bb37c239",
+      "sha256": "578f94266598a09f10b4fb42375ec610b74b248e7e9ef58715b0c834e9005bfa",
+      "bytes": 84604,
+      "transformation": {
+        "format": "WebP",
+        "width": 1920,
+        "quality": 92,
+        "crop": false,
+        "contentRetouched": false
+      }
+    },
+    {
+      "file": "assets/release-1.2/duo-1.webp",
+      "source": "build/duo-store-screenshots-r31/production/en-US/slide-1.png",
+      "sourceSHA256": "92a8143307911585d77a281b350be5df33927f33a41d47caa04c9150b990fcad",
+      "sha256": "0dba7cf02fd3771b914ce9ad15d81a014032ccee62483361d022d76db72c2e4b",
+      "bytes": 64780,
+      "transformation": {
+        "format": "WebP",
+        "width": 920,
+        "quality": 92,
+        "crop": false,
+        "contentRetouched": false
+      }
+    },
+    {
+      "file": "assets/release-1.2/duo-2.webp",
+      "source": "build/duo-store-screenshots-r31/production/en-US/slide-2.png",
+      "sourceSHA256": "43ed21098c80c3e22868ca09b8f840288b520961120a63e7129705b1ef21f50d",
+      "sha256": "3ea6cae83facb7d9b4c207965661fbac8a540e992c3f17cc96dda4f8875690ec",
+      "bytes": 53188,
+      "transformation": {
+        "format": "WebP",
+        "width": 920,
+        "quality": 92,
+        "crop": false,
+        "contentRetouched": false
+      }
+    },
+    {
+      "file": "assets/release-1.2/tour-poster.webp",
+      "source": "build/global-media-r24/en-US/static/header/1-after.png",
+      "sourceSHA256": "7671d0afd6e93cdc3d1b75f90ec73bfdc12d966d42ed6fe223841455b4d388b8",
+      "sha256": "c61e3d9b9f8cf06a4ed55a774fe35c7a7773b30389bd96215b73334f55574cb6",
+      "bytes": 62590,
+      "transformation": {
+        "format": "WebP",
+        "width": 1920,
+        "quality": 92,
+        "crop": false,
+        "contentRetouched": false
+      }
+    },
+    {
+      "file": "assets/release-1.2/product-tour.mp4",
+      "source": "build/global-media-r24/en-US/header/final-clean/header-en-US-preview.mp4",
+      "sourceSHA256": "807d98e0fc86d6276f831e7ce1f3ea9c1615999b49f2f2cc31dc5238b89915cd",
+      "sha256": "807d98e0fc86d6276f831e7ce1f3ea9c1615999b49f2f2cc31dc5238b89915cd",
+      "bytes": 1844530,
+      "transformation": "none; approved R24 web preview, unchanged 24-second movie"
+    },
+    {
+      "file": "assets/app-icon.webp",
+      "source": "Website 893f30c:assets/app-icon.png",
+      "sourceSHA256": "1a0e584b423435f1e99585917619e68359fcfb4111ea2545f43593379ccee336",
+      "sha256": "3916e0361a467ef30000fdc013fc2dc5a74a94917c91f3f6af6af36aae224922",
+      "bytes": 2272,
+      "transformation": "resize/encode only; original app icon artwork"
+    },
+    {
+      "file": "assets/favicon.png",
+      "source": "Website 893f30c:assets/app-icon.png",
+      "sourceSHA256": "1a0e584b423435f1e99585917619e68359fcfb4111ea2545f43593379ccee336",
+      "sha256": "0c4f3549668a7220affebfad0b48075e9c46d325cd278fae0e8fa430920549c5",
+      "bytes": 7068,
+      "transformation": "resize/encode only; original app icon artwork"
+    },
+    {
+      "file": "assets/release-1.2/social-poster.png",
+      "source": "build/global-media-r24/en-US/static/header/1-after.png",
+      "sourceSHA256": "7671d0afd6e93cdc3d1b75f90ec73bfdc12d966d42ed6fe223841455b4d388b8",
+      "sha256": "eb357261db6e6287b68ae2269be951adced59df5ad1bb42d7d3e7ec8d0cc5ae1",
+      "bytes": 204684,
+      "transformation": "1200px-wide PNG for social previews; resize only, no crop/retouch"
+    }
+  ],
+  "notes": [
+    "Website copies are resized/encoded only. App source images and movie masters unchanged.",
+    "iPhone/Mac source PNG checksums match prior ASC readback; Duo sources match frozen R31 gates.",
+    "Website contains no analytics SDK or analytics collector; app collection remains disabled."
+  ]
+}
