@@ -1,0 +1,658 @@
+{
+  "published": "2026-11-15",
+  "modified": "2026-11-15",
+  "campaignDate": "20261115",
+  "staticPages": [
+    {"path": "", "lastmod": "2026-11-15"},
+    {"path": "privacy/", "lastmod": "2026-11-12"}
+  ],
+  "locales": {
+    "en": {
+      "tag": "en",
+      "ogLocale": "en_US",
+      "dir": "",
+      "name": "English",
+      "ui": {
+        "skip": "Skip to content",
+        "homeAria": "Status Bar Studio home",
+        "navAria": "Guide navigation",
+        "breadcrumbAria": "Breadcrumb",
+        "home": "Home",
+        "homeFooter": "Home",
+        "guides": "Guides",
+        "eyebrow": "Status Bar Studio guide",
+        "updated": "Updated {date}",
+        "getApp": "Get the app",
+        "download": "Download on the App Store",
+        "downloadMac": "Get it for Mac",
+        "ctaTitle": "Fix the screenshot you already have.",
+        "ctaText": "Status Bar Studio is free to download for iPhone and Mac. The White or Black preset at 9:41 and 100% is free for single screenshots, with no watermark. Pro options are shown in the app, with local prices displayed by Apple before purchase.",
+        "related": "More guides",
+        "backHome": "← Back to Status Bar Studio",
+        "privacy": "Privacy",
+        "terms": "Terms",
+        "devicesCaption": "Supported full-size iPhone screenshot sizes",
+        "devicesSize": "Pixel dimensions",
+        "devicesModels": "Model family"
+      }
+    },
+    "zh-hans": {
+      "tag": "zh-Hans",
+      "ogLocale": "zh_CN",
+      "dir": "zh-hans",
+      "name": "简体中文",
+      "ui": {
+        "skip": "跳到正文",
+        "homeAria": "Status Bar Studio 首页",
+        "navAria": "指南导航",
+        "breadcrumbAria": "当前位置",
+        "home": "首页",
+        "homeFooter": "官网首页（英文）",
+        "guides": "指南",
+        "eyebrow": "Status Bar Studio 指南",
+        "updated": "更新于 {date}",
+        "getApp": "获取 App",
+        "download": "在 App Store 下载",
+        "downloadMac": "获取 Mac 版",
+        "ctaTitle": "截图已经有了，把状态栏整理好就行。",
+        "ctaText": "Status Bar Studio 可免费下载，支持 iPhone 和 Mac，App 内提供简体中文界面。单张截图使用白色或黑色预设（9:41、100% 电量）免费，无水印。Pro 的购买方式可在 App 内查看，价格由 App Store 在购买前显示。",
+        "related": "更多指南",
+        "backHome": "← 返回 Status Bar Studio 官网（英文）",
+        "privacy": "隐私政策（英文）",
+        "terms": "使用条款",
+        "devicesCaption": "支持的 iPhone 完整截图尺寸",
+        "devicesSize": "像素尺寸",
+        "devicesModels": "机型"
+      }
+    }
+  },
+  "devices": [
+    {"size": "1170 × 2532", "en": "iPhone 12, 12 Pro, 13, 13 Pro, 14, and 17e", "zh-hans": "iPhone 12、12 Pro、13、13 Pro、14、17e"},
+    {"size": "1284 × 2778", "en": "iPhone 12 Pro Max, 13 Pro Max, and 14 Plus", "zh-hans": "iPhone 12 Pro Max、13 Pro Max、14 Plus"},
+    {"size": "1179 × 2556", "en": "iPhone 14 Pro, 15, 15 Pro, and 16", "zh-hans": "iPhone 14 Pro、15、15 Pro、16"},
+    {"size": "1206 × 2622", "en": "iPhone 16 Pro, 17, 17 Pro, and 18 Pro", "zh-hans": "iPhone 16 Pro、17、17 Pro、iPhone 18 Pro"},
+    {"size": "1260 × 2736", "en": "iPhone Air", "zh-hans": "iPhone Air"},
+    {"size": "1290 × 2796", "en": "iPhone 14 Pro Max, 15 Plus, 15 Pro Max, and 16 Plus", "zh-hans": "iPhone 14 Pro Max、15 Plus、15 Pro Max、16 Plus"},
+    {"size": "1320 × 2868", "en": "iPhone 16 Pro Max, 17 Pro Max, and 18 Pro Max", "zh-hans": "iPhone 16 Pro Max、17 Pro Max、iPhone 18 Pro Max"}
+  ],
+  "index": {
+    "en": {
+      "metaTitle": "iPhone screenshot status bar guides — Status Bar Studio",
+      "description": "Practical guides to cleaner iPhone screenshot status bars: get 9:41, change the time and battery, clean many screenshots at once, and why Apple uses 9:41.",
+      "h1": "Guides to a cleaner screenshot status bar",
+      "lede": "Short, practical answers for people who already have the screenshot and want its status bar to look deliberate. Each guide also says when a free alternative, such as the iOS Simulator, is the better choice."
+    },
+    "zh-hans": {
+      "metaTitle": "iPhone 截图状态栏指南 — Status Bar Studio",
+      "description": "整理 iPhone 截图状态栏的实用指南：改成 9:41、修改时间和电量、一次处理多张截图，以及苹果为什么用 9:41。",
+      "h1": "把截图状态栏整理干净的几篇指南",
+      "lede": "写给已经有截图、只想让状态栏看起来整洁用心的人。每篇都会直说：什么时候用免费办法（比如 iOS 模拟器）反而更合适。"
+    }
+  },
+  "guides": [
+    {
+      "slug": "clean-status-bar-iphone-screenshot",
+      "campaign": "clean",
+      "locales": {
+        "en": {
+          "title": "How to get a clean 9:41 status bar on an iPhone screenshot you already took",
+          "metaTitle": "How to get a clean 9:41 status bar on an iPhone screenshot",
+          "description": "Already took the screenshot? Fix its status bar afterwards: 9:41, full battery, tidy signal and Wi-Fi, same pixel size. Steps, free alternatives and limits.",
+          "card": "Fix the status bar of a real-device screenshot without retaking it: the free White or Black 9:41 preset, step by step.",
+          "answer": "You do not have to retake it. Import the screenshot into Status Bar Studio on iPhone or Mac, choose the free White or Black preset, and export a new PNG whose status bar shows 9:41 and a 100% battery. Only the status bar area is edited; everything below it, and the image’s pixel dimensions, stay exactly as they were.",
+          "sections": [
+            {
+              "heading": "What makes a status bar look messy",
+              "blocks": [
+                {"p": "A real-device screenshot records whatever the phone happened to be doing: an odd time, a low battery, one bar of signal, a location arrow, or a label for returning to the previous app. None of that matters in a chat. It does distract in an App Store image, a slide, a help article or a social post, and across a set of screenshots, mismatched times and battery levels look careless."},
+                {"figure": {"src": "assets/release-1.2/iphone-4.webp", "width": 880, "height": 1912, "kind": "phone", "alt": "Before and after of the same iPhone screenshot. Before: 7:15, a location arrow, a return-to-app label, weak LTE signal and 31% battery. After: 9:41, full signal, Wi-Fi and a full battery, with the rest of the image unchanged.", "caption": "Only the status bar changes; the rest of the screenshot is left alone."}}
+              ]
+            },
+            {
+              "heading": "Steps on iPhone",
+              "blocks": [
+                {"ol": [
+                  "**Start from the full-size screenshot.** Use the original PNG or JPEG from Photos or Files, not a cropped or resized copy. The app recognizes a screenshot by its exact pixel dimensions.",
+                  "**Import it.** Open Status Bar Studio and choose **Import from Photos** or **Import from Files**.",
+                  "**Let the app match the layout.** Compatible sizes are recognized automatically. A few models share a screenshot size; the app reads the status bar layout to tell them apart and asks you only when it is unsure.",
+                  "**Pick White or Black.** This is the free preset: 9:41 and a 100% battery, exported without a watermark. Choose whichever matches the top of your screenshot.",
+                  "**Compare Before and After.** If the app flags a complex background, review that image; you can keep the original status bar when needed.",
+                  "**Export.** Save the new PNG to Photos or Files, or send it through the share sheet. It has the original dimensions, and your source screenshot is never overwritten."
+                ]}
+              ]
+            },
+            {
+              "heading": "The same job on a Mac",
+              "blocks": [
+                {"p": "The native Mac app does the same thing with more room: drag screenshots in from Finder or Photos, compare the two versions side by side, inspect them at 100% or 200%, and export. It is the handier option when the screenshots are already on your Mac for a deck, a document or a store listing."}
+              ]
+            },
+            {
+              "heading": "What is free, and what needs Pro",
+              "blocks": [
+                {"p": "Status Bar Studio sets a consistent time, signal, Wi-Fi and battery, and removes unwanted location indicators and return-to-app labels."},
+                {"ul": [
+                  "**Free:** White or Black status bars with the 9:41, 100% battery preset, for single screenshots, as often as you like, at original size and without a watermark. You can preview every other style before you export.",
+                  "**Pro:** the Seamless, Frosted, Gradient and Color styles; a custom time in 12- or 24-hour format; a custom battery level; batches of up to 50 screenshots; and saved workspaces."
+                ]},
+                {"p": "If you want a time other than 9:41, see [how to change the time and battery](guide:change-time-battery-in-screenshot). For a whole folder, see [cleaning many screenshots at once](guide:clean-many-screenshots-at-once)."}
+              ]
+            },
+            {
+              "heading": "When a free alternative is enough",
+              "blocks": [
+                {"p": "You may not need an app at all."},
+                {"p": "**You are a developer and can capture again.** The iOS Simulator can override its status bar before you take the screenshot. If your screenshots come from the Simulator anyway, this is the better choice:"},
+                {"code": "xcrun simctl status_bar booted override --time \"9:41\" --batteryState charged --batteryLevel 100 --wifiBars 3 --cellularBars 4"},
+                {"p": "Run `xcrun simctl status_bar booted clear` to undo it."},
+                {"p": "**You are recording video.** A QuickTime Player recording of an iPhone connected to a Mac shows a tidied status bar by itself."},
+                {"p": "**The screen is easy to reproduce.** For one screenshot, retaking it with a charged phone can be quicker than editing."},
+                {"p": "Status Bar Studio earns its place when the screenshot already exists and redoing it is impractical: a real-device capture sent by a tester or a customer, a state that is hard to reproduce, or images collected over several weeks. It also suits marketers, designers, writers and support teams who never open Xcode."}
+              ]
+            },
+            {
+              "heading": "Limits worth knowing",
+              "blocks": [
+                {"ul": [
+                  "Status Bar Studio edits imported image files only. It does not change your iPhone’s live system status bar or capture the screen in the background.",
+                  "The export is always a new PNG at the original dimensions.",
+                  "Screenshots must be full-size PNG or JPEG files in one of the sizes below. Display Zoom, cropping or resizing can produce unsupported dimensions."
+                ]},
+                {"devices": true},
+                {"p": "Duo screenshots from the inner and outer displays are supported too; their exact sizes are listed on the [homepage](home#devices)."}
+              ]
+            }
+          ]
+        },
+        "zh-hans": {
+          "title": "已经截好的 iPhone 截图，怎么把状态栏改成干净的 9:41",
+          "metaTitle": "iPhone 截图状态栏怎么改成干净的 9:41（不用重截）",
+          "description": "截图已经截好了？不用重截，事后把状态栏改成 9:41、满电、信号和 Wi-Fi 整齐，图片尺寸不变。附步骤、免费替代方案和使用限制。",
+          "card": "真机截图不用重截：用免费的白色或黑色 9:41 预设，一步步把状态栏整理干净。",
+          "answer": "不用重新截图。把截图导入 Status Bar Studio（iPhone 或 Mac 都行），选免费的白色或黑色预设，再导出一张新的 PNG，状态栏就是 9:41、电量 100%。改动只发生在状态栏区域，下方的画面和图片的像素尺寸都保持原样。",
+          "sections": [
+            {
+              "heading": "状态栏为什么会显得乱",
+              "blocks": [
+                {"p": "真机截图会如实记下手机当时的样子：一个随手截到的时间、快见底的电量、只剩一格的信号、定位箭头，还有左上角那个“返回上一个 App”的标签。聊天时发给朋友无所谓，可一旦要放进 App Store 预览图、演示文稿、帮助文档或者社交平台的图文里，这些细节就很抢眼；一组截图里时间和电量各不相同，更显得不够用心。"},
+                {"figure": {"src": "assets/release-1.2/iphone-4.webp", "width": 880, "height": 1912, "kind": "phone", "alt": "同一张 iPhone 截图处理前后的对比（界面为英文）。处理前：时间 7:15，带定位箭头和返回 App 标签，LTE 信号弱，电量 31%；处理后：9:41、满格信号、Wi-Fi、满电，画面其余部分不变。", "caption": "只有状态栏变了，截图其余部分原样保留。（示意图为英文界面）"}}
+              ]
+            },
+            {
+              "heading": "在 iPhone 上的步骤",
+              "blocks": [
+                {"ol": [
+                  "**准备原始截图。**用“照片”或“文件”里的完整 PNG、JPEG 原图，不要用裁剪过或缩放过的版本——App 是按精确的像素尺寸来识别截图的。",
+                  "**导入。**打开 Status Bar Studio，从“照片”或“文件”导入截图。",
+                  "**让 App 匹配机型。**兼容的尺寸会自动识别；少数机型的截图尺寸相同，App 会读取状态栏布局来区分，只有拿不准时才请你选。",
+                  "**选白色或黑色。**这就是免费预设：9:41、电量 100%，导出没有水印。看截图顶部是浅色还是深色，选相配的那个。",
+                  "**对比处理前后。**背景比较复杂时，App 会提示你检查这张图；必要时可以保留原来的状态栏。",
+                  "**导出。**把新的 PNG 保存到“照片”或“文件”，或者通过分享面板发出去。尺寸与原图一致，原始截图不会被覆盖。"
+                ]}
+              ]
+            },
+            {
+              "heading": "在 Mac 上也一样",
+              "blocks": [
+                {"p": "原生 Mac 版做的是同一件事，只是屏幕更大：从访达或“照片”把截图拖进来，并排对比前后效果，以 100% 或 200% 查看细节，然后导出。截图本来就在电脑上、要用来做方案、写文档或准备上架素材时，用 Mac 更顺手。"}
+              ]
+            },
+            {
+              "heading": "哪些免费，哪些需要 Pro",
+              "blocks": [
+                {"p": "Status Bar Studio 可以统一时间、信号、Wi-Fi 和电量显示，并移除多余的定位指示和返回 App 标签。"},
+                {"ul": [
+                  "**免费：**单张截图导出白色或黑色状态栏，使用 9:41、100% 电量预设，不限次数，原始尺寸，无水印。其他样式在导出前都可以预览。",
+                  "**需要 Pro：**无缝、磨砂、渐变、纯色样式；自定义时间和 12/24 小时制；自定义电量；一次最多 50 张的批量编辑；以及保存工作区。"
+                ]},
+                {"p": "想显示 9:41 以外的时间，请看[怎么修改截图里的时间和电量](guide:change-time-battery-in-screenshot)；要处理一整批，请看[一次整理多张截图](guide:clean-many-screenshots-at-once)。"}
+              ]
+            },
+            {
+              "heading": "什么时候用免费办法就够了",
+              "blocks": [
+                {"p": "有些情况其实用不着装 App。"},
+                {"p": "**你是开发者，而且可以重新截。** iOS 模拟器可以在截图之前覆盖状态栏。如果截图本来就出自模拟器，这是更好的选择："},
+                {"code": "xcrun simctl status_bar booted override --time \"9:41\" --batteryState charged --batteryLevel 100 --wifiBars 3 --cellularBars 4"},
+                {"p": "用完后执行 `xcrun simctl status_bar booted clear` 即可恢复。"},
+                {"p": "**你要的是录屏。**把 iPhone 连到 Mac，用 QuickTime Player 录制，画面里的状态栏本身就是整理过的。"},
+                {"p": "**界面很容易重现。**只有一张的话，给手机充好电再截一次，可能比修图还快。"},
+                {"p": "Status Bar Studio 真正派上用场的，是截图已经存在、又不方便重来的时候：测试同事或用户发来的真机截图、很难复现的界面状态，或者几个星期里陆续攒下的一堆图。对从来不打开 Xcode 的运营、设计、文案和客服同事来说，它也更省事。"}
+              ]
+            },
+            {
+              "heading": "需要了解的限制",
+              "blocks": [
+                {"ul": [
+                  "Status Bar Studio 只编辑导入的图片文件，不会改变 iPhone 实时的系统状态栏，也不会在后台截屏。",
+                  "导出的始终是一张原始尺寸的新 PNG。",
+                  "截图须为下表尺寸之一的完整 PNG 或 JPEG。显示缩放、裁剪或调整大小都可能导致尺寸不受支持。"
+                ]},
+                {"devices": true},
+                {"p": "Duo 的内屏和外屏截图同样支持，具体尺寸见[官网首页](home#devices)（英文）。"}
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "change-time-battery-in-screenshot",
+      "campaign": "time_battery",
+      "locales": {
+        "en": {
+          "title": "How to change the time and battery level shown in an iPhone screenshot",
+          "metaTitle": "How to change the time and battery in an iPhone screenshot",
+          "description": "Set the clock and battery shown in an existing iPhone screenshot: 9:41 and 100% free, or any supported time, 12/24-hour format and battery level with Pro.",
+          "card": "9:41 and 100% are free. A custom time, a 12- or 24-hour clock and a chosen battery level need Pro. Here is how each works.",
+          "answer": "If you want the standard look, 9:41 with a full battery, the free preset in Status Bar Studio does it: import the screenshot, choose White or Black, export. To show any other time, switch between 12- and 24-hour format, or pick a specific battery level, you need Pro. In both cases the app changes the image file only, never your phone’s actual clock or battery reading.",
+          "sections": [
+            {
+              "heading": "First decide which result you need",
+              "blocks": [
+                {"ul": [
+                  "**9:41 and a 100% battery:** the free preset. White or Black status bar, single screenshots, no watermark.",
+                  "**Another time,** such as 10:30 for a calendar screenshot or 18:00 for an evening scene: Pro.",
+                  "**A 24-hour clock,** or a switch back to 12-hour: Pro.",
+                  "**A specific battery level** instead of 100%: Pro."
+                ]}
+              ]
+            },
+            {
+              "heading": "Steps",
+              "blocks": [
+                {"ol": [
+                  "**Import the full-size screenshot.** On iPhone, import from Photos or Files; on Mac, drag it in from Finder or Photos. Use the original PNG or JPEG, not a cropped or resized copy.",
+                  "**For the standard look, choose White or Black** and go straight to step 6.",
+                  "**Set the time.** With Pro, set any supported time and choose 12-hour or 24-hour format.",
+                  "**Set the battery level.**",
+                  "**Adjust the rest if needed:** light or dark glyphs so the time and icons stay readable, one of the Pro styles (Seamless, Frosted, Gradient or Color), and normalized signal and Wi-Fi.",
+                  "**Compare Before and After,** and zoom in on the status bar to check it.",
+                  "**Export.** You get a new PNG at the original dimensions, saved to Photos or Files or sent through the share sheet. The source screenshot is never overwritten."
+                ]},
+                {"figure": {"src": "assets/release-1.2/mac-5.webp", "width": 1920, "height": 1200, "kind": "wide", "alt": "Status Bar Studio on Mac with Time, 12h/24h Clock, Glyphs and Battery controls beside a before-and-after crop of a status bar, where 7:15 with a low battery becomes 9:41 with a full battery on a gradient background.", "caption": "Time, clock format, glyph and battery controls in the Mac app, next to a before-and-after crop of the status bar."}}
+              ]
+            },
+            {
+              "heading": "Picking a believable time",
+              "blocks": [
+                {"p": "9:41 is the safe default because readers recognise it from Apple’s own images ([here is why](guide:why-9-41)). Choose something else when the time is part of the story: a morning alarm, a lunchtime order, an evening workout. Keep one time and one battery level across a set of screenshots so they read as a single session, and match the clock format to the audience you are writing for."}
+              ]
+            },
+            {
+              "heading": "When a free alternative is enough",
+              "blocks": [
+                {"p": "Both free routes only help **before** the screenshot exists:"},
+                {"ul": [
+                  "**On your own iPhone:** open Settings, then General, then Date & Time, turn off Set Automatically, pick the time, take the screenshot, and switch it back. Charge the phone first if you want a full battery. It costs nothing, but it changes your real clock for a moment and has to be repeated for every session.",
+                  "**In the iOS Simulator:** developers can run `xcrun simctl status_bar booted override --time \"9:41\" --batteryState charged --batteryLevel 100` before capturing, and `xcrun simctl status_bar booted clear` afterwards."
+                ]},
+                {"p": "If the screenshot is already taken, on a real device, and you cannot or do not want to redo it, editing the image is the practical option. To do that for a whole set, see [cleaning many screenshots at once](guide:clean-many-screenshots-at-once)."}
+              ]
+            },
+            {
+              "heading": "Use it for presentation, not as proof",
+              "blocks": [
+                {"p": "A tidied status bar is a presentation choice for marketing, design and documentation images. Do not use an edited time or battery level to misrepresent when or where something happened."}
+              ]
+            },
+            {
+              "heading": "Limits worth knowing",
+              "blocks": [
+                {"ul": [
+                  "Status Bar Studio edits imported image files only. It does not change your iPhone’s live system status bar, and it does not capture the screen in the background.",
+                  "Custom time, clock format and battery level are Pro features. The free preset is fixed at 9:41, 12-hour time and 100% battery.",
+                  "Screenshots must be full-size PNG or JPEG files in one of the sizes below. Display Zoom, cropping or resizing can produce unsupported dimensions."
+                ]},
+                {"devices": true},
+                {"p": "Duo screenshots are supported as well; their custom controls depend on the layout. Sizes are listed on the [homepage](home#devices)."}
+              ]
+            }
+          ]
+        },
+        "zh-hans": {
+          "title": "怎么修改 iPhone 截图里显示的时间和电量",
+          "metaTitle": "怎么修改 iPhone 截图里的时间和电量",
+          "description": "修改已有 iPhone 截图里显示的时间和电量：9:41 和 100% 电量免费；自定义时间、12/24 小时制和电量需要 Pro。附具体步骤和免费做法。",
+          "card": "9:41 加满电是免费的；想换成别的时间、24 小时制或指定电量，需要 Pro。两种情况分别怎么做。",
+          "answer": "如果想要的是最常见的效果——9:41 加满电——用 Status Bar Studio 的免费预设就够了：导入截图，选白色或黑色，导出。想显示别的时间、切换 12/24 小时制，或者指定某个电量，则需要 Pro。不管哪种，App 改的都只是这张图片，不会动手机真实的时钟和电量。",
+          "sections": [
+            {
+              "heading": "先想清楚要哪种效果",
+              "blocks": [
+                {"ul": [
+                  "**9:41、电量 100%：**免费预设。白色或黑色状态栏，单张截图，无水印。",
+                  "**别的时间，**比如日历截图配 10:30、晚间场景配 18:00：需要 Pro。",
+                  "**24 小时制，**或者改回 12 小时制：需要 Pro。",
+                  "**指定电量，**而不是 100%：需要 Pro。"
+                ]}
+              ]
+            },
+            {
+              "heading": "操作步骤",
+              "blocks": [
+                {"ol": [
+                  "**导入完整尺寸的截图。**iPhone 上从“照片”或“文件”导入；Mac 上从访达或“照片”拖进来。请用原始的 PNG 或 JPEG，不要用裁剪或缩放过的版本。",
+                  "**只要标准效果的话，选白色或黑色，**然后直接跳到第 6 步。",
+                  "**设置时间。**开通 Pro 后，可以设置支持范围内的任意时间，并选择 12 或 24 小时制。",
+                  "**设置电量。**",
+                  "**按需调整其他细节：**选浅色或深色图标，保证时间和图标看得清；换一种 Pro 样式（无缝、磨砂、渐变或纯色）；统一信号和 Wi-Fi 显示。",
+                  "**对比处理前后，**放大状态栏检查一遍。",
+                  "**导出。**得到一张原始尺寸的新 PNG，可以保存到“照片”或“文件”，也可以通过分享面板发送。原始截图不会被覆盖。"
+                ]},
+                {"figure": {"src": "assets/release-1.2/mac-5.webp", "width": 1920, "height": 1200, "kind": "wide", "alt": "Mac 版 Status Bar Studio（英文界面）：右侧是时间、12/24 小时制、图标明暗和电量控件，中间是状态栏处理前后的对比，7:15、低电量变成渐变背景上的 9:41、满电。", "caption": "Mac 版里的时间、时钟格式、图标和电量控件，旁边是状态栏处理前后的对比。（示意图为英文界面）"}}
+              ]
+            },
+            {
+              "heading": "时间选多少才自然",
+              "blocks": [
+                {"p": "9:41 是最稳妥的默认值，因为大家在苹果自己的宣传图里早就看熟了（[原因在这里](guide:why-9-41)）。如果时间本身是内容的一部分——早起的闹钟、中午的外卖订单、晚上的运动记录——那就换成合适的时间。同一组截图最好用同一个时间和电量，看起来才像一次连贯的操作；12 还是 24 小时制，按读者的习惯来选。"}
+              ]
+            },
+            {
+              "heading": "什么时候用免费办法就够了",
+              "blocks": [
+                {"p": "下面两种免费做法都只在**截图之前**管用："},
+                {"ul": [
+                  "**用自己的 iPhone：**打开“设置”>“通用”>“日期与时间”，关闭“自动设置”，调到想要的时间，截图，然后记得改回来。想要满电就先充好电。这样不花钱，但会临时改动手机的真实时间，而且每次都得重来一遍。",
+                  "**用 iOS 模拟器：**开发者可以在截图前执行 `xcrun simctl status_bar booted override --time \"9:41\" --batteryState charged --batteryLevel 100`，截完再执行 `xcrun simctl status_bar booted clear` 恢复。"
+                ]},
+                {"p": "如果截图已经在真机上截好了，又没法重来或者不想重来，直接改图才是省事的办法。要一次改一整组，请看[一次整理多张截图](guide:clean-many-screenshots-at-once)。"}
+              ]
+            },
+            {
+              "heading": "用来美化展示，不要用来作假",
+              "blocks": [
+                {"p": "整理状态栏是为了让宣传图、设计稿和文档配图更整洁。请不要拿改过的时间或电量去误导别人，把它当成某件事在何时何地发生的证明。"}
+              ]
+            },
+            {
+              "heading": "需要了解的限制",
+              "blocks": [
+                {"ul": [
+                  "Status Bar Studio 只编辑导入的图片文件，不会改变 iPhone 实时的系统状态栏，也不会在后台截屏。",
+                  "自定义时间、时钟格式和电量属于 Pro 功能。免费预设固定为 9:41、12 小时制、100% 电量。",
+                  "截图须为下表尺寸之一的完整 PNG 或 JPEG。显示缩放、裁剪或调整大小都可能导致尺寸不受支持。"
+                ]},
+                {"devices": true},
+                {"p": "Duo 截图同样支持，可用的自定义控件取决于截图布局。具体尺寸见[官网首页](home#devices)（英文）。"}
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "clean-many-screenshots-at-once",
+      "campaign": "batch",
+      "locales": {
+        "en": {
+          "title": "How to clean the status bar on many iPhone screenshots at once, on iPhone or Mac",
+          "metaTitle": "Clean the status bar on many iPhone screenshots at once",
+          "description": "Apply one status bar preset to up to 50 iPhone screenshots in a batch, on iPhone or the native Mac app, with folder export on Mac. Steps, limits, free options.",
+          "card": "One preset across up to 50 screenshots, review flagged items, and export a batch to a folder on Mac.",
+          "answer": "Batch Editing in Status Bar Studio applies one status bar preset to up to 50 screenshots in a single pass, on iPhone or in the native Mac app. Items the app is unsure about are flagged so you can review them individually, and on Mac the whole batch exports to a folder. Batch Editing is a Pro feature; a handful of screenshots can be done one at a time with the free preset.",
+          "sections": [
+            {
+              "heading": "Before you start",
+              "blocks": [
+                {"ul": [
+                  "Gather the full-size originals in one place: an album in Photos, or a folder in Files or Finder.",
+                  "Decide on one look for the whole set, meaning time, battery level and style, so the screenshots read as a single session.",
+                  "Batch Editing is part of Pro. An eligible Pro purchase works on both iPhone and Mac under the same Apple Account; use Restore Purchases if necessary."
+                ]}
+              ]
+            },
+            {
+              "heading": "Steps on iPhone",
+              "blocks": [
+                {"ol": [
+                  "**Open Batch Editing** from the app’s home screen.",
+                  "**Add screenshots** with **Add Photos** or **Add Files**. A batch holds up to 50.",
+                  "**Choose one preset** for the batch, then process it.",
+                  "**Check the results.** Items the app is unsure about are flagged for review. Open them individually, adjust their settings, or keep the original status bar.",
+                  "**Lock or exclude where needed.** A locked item keeps its own settings when you apply a new preset; an excluded image stays in the workspace but is skipped during processing and export.",
+                  "**Export the batch.** Every result is a new PNG at its original dimensions, and your source screenshots are not overwritten."
+                ]},
+                {"figure": {"src": "assets/release-1.2/iphone-7.webp", "width": 880, "height": 1912, "kind": "phone", "alt": "Batch workspace in Status Bar Studio on iPhone: three of 50 items, each marked Ready with a 9:41 status bar, and Add Photos, Add Files, Select Preset, Process Batch and Export Batch buttons.", "caption": "A batch workspace on iPhone: one preset, up to 50 items."}}
+              ]
+            },
+            {
+              "heading": "Steps on Mac",
+              "blocks": [
+                {"ol": [
+                  "**Drag the screenshots in** from Finder or Photos.",
+                  "**Apply one setup across the batch.** Compare Before and After side by side and inspect any image at 100% or 200%.",
+                  "**Export the batch to a folder.**"
+                ]},
+                {"figure": {"src": "assets/release-1.2/mac-4.webp", "width": 1920, "height": 1200, "kind": "wide", "alt": "Status Bar Studio on Mac with five screenshots in the sidebar, each marked Preview ready, a side-by-side Before and After comparison of 7:15 changed to 9:41, and editing controls with an Export PNG button.", "caption": "The Mac app with a batch in the sidebar and a side-by-side comparison."}},
+                {"p": "The Mac is the natural place for this when the screenshots already live in a project folder for a store listing, a deck or a help center."}
+              ]
+            },
+            {
+              "heading": "Pausing, resuming and larger sets",
+              "blocks": [
+                {"p": "Pro saves batch workspaces locally, so you can stop and pick up later on the same device. Images and workspaces do not sync between iPhone and Mac automatically. If you have more than 50 screenshots, split them into several batches and use the same settings for each."}
+              ]
+            },
+            {
+              "heading": "When a free alternative is enough",
+              "blocks": [
+                {"ul": [
+                  "**A handful of screenshots:** the free White or Black preset at 9:41 and 100% has no export limit. Doing five images one at a time is perfectly reasonable; the steps are in [how to get a clean 9:41 status bar](guide:clean-status-bar-iphone-screenshot).",
+                  "**You generate the screenshots yourself:** if they come from the iOS Simulator, run `xcrun simctl status_bar booted override --time \"9:41\" --batteryState charged --batteryLevel 100` once before you capture, and every screenshot comes out consistent. That beats fixing them afterwards."
+                ]},
+                {"p": "Batch editing is for screenshots that already exist: real-device captures from colleagues, testers or customers, gathered over weeks, with a different time and battery level on every one."}
+              ]
+            },
+            {
+              "heading": "Limits worth knowing",
+              "blocks": [
+                {"ul": [
+                  "A batch holds up to 50 screenshots, and Batch Editing requires Pro.",
+                  "Status Bar Studio edits imported image files only. It does not change the live system status bar on your iPhone.",
+                  "Saved workspaces stay on the device where you created them.",
+                  "Every screenshot must be a full-size PNG or JPEG file in one of the sizes below. Display Zoom, cropping or resizing can produce unsupported dimensions."
+                ]},
+                {"devices": true},
+                {"p": "Duo screenshots are supported as well; sizes are listed on the [homepage](home#devices)."}
+              ]
+            }
+          ]
+        },
+        "zh-hans": {
+          "title": "一次整理多张 iPhone 截图的状态栏（iPhone 或 Mac）",
+          "metaTitle": "批量整理多张 iPhone 截图的状态栏（iPhone / Mac）",
+          "description": "一次最多为 50 张 iPhone 截图套用同一个状态栏预设，iPhone 和原生 Mac 版都能做，Mac 上可整批导出到文件夹。附步骤、限制和免费做法。",
+          "card": "一个预设套用到最多 50 张截图，逐张检查被标记的项目，在 Mac 上整批导出到文件夹。",
+          "answer": "Status Bar Studio 的“批量编辑”可以把同一个状态栏预设一次套用到最多 50 张截图，iPhone 和原生 Mac 版都支持。App 拿不准的图片会被标记出来，方便你单独检查；在 Mac 上还能把整批结果导出到一个文件夹。批量编辑属于 Pro 功能；如果只有几张，用免费预设一张一张处理也可以。",
+          "sections": [
+            {
+              "heading": "开始之前",
+              "blocks": [
+                {"ul": [
+                  "把完整尺寸的原图集中放好：“照片”里建一个相簿，或者“文件”、访达里放一个文件夹。",
+                  "先定好整组截图的统一效果——时间、电量和样式——这样看起来才像一次连贯的操作。",
+                  "批量编辑包含在 Pro 里。符合条件的 Pro 购买在同一个 Apple 账户下可同时用于 iPhone 和 Mac，必要时使用“恢复购买”。"
+                ]}
+              ]
+            },
+            {
+              "heading": "在 iPhone 上的步骤",
+              "blocks": [
+                {"ol": [
+                  "**进入批量编辑。**在 App 首页打开“批量编辑”。",
+                  "**添加截图。**从“照片”或“文件”添加，一批最多 50 张。",
+                  "**选一个预设，**套用到整批，然后开始处理。",
+                  "**检查结果。**App 拿不准的项目会被标记为需要检查。逐张打开，调整设置，或者保留原来的状态栏。",
+                  "**按需锁定或排除。**锁定的项目在套用新预设时会保留自己的设置；排除的图片仍留在工作区里，但处理和导出时会跳过。",
+                  "**导出整批。**每张都是原始尺寸的新 PNG，原始截图不会被覆盖。"
+                ]},
+                {"figure": {"src": "assets/release-1.2/iphone-7.webp", "width": 880, "height": 1912, "kind": "phone", "alt": "iPhone 上 Status Bar Studio 的批量工作区（英文界面）：50 个名额中已有 3 张截图，都显示 9:41 状态栏并标记为就绪，下方是添加照片、添加文件、选择预设、处理和导出整批的按钮。", "caption": "iPhone 上的批量工作区：一个预设，最多 50 张。（示意图为英文界面）"}}
+              ]
+            },
+            {
+              "heading": "在 Mac 上的步骤",
+              "blocks": [
+                {"ol": [
+                  "**把截图拖进来。**从访达或“照片”拖入即可。",
+                  "**为整批套用同一套设置。**并排对比处理前后，任意一张都可以用 100% 或 200% 查看细节。",
+                  "**把整批导出到文件夹。**"
+                ]},
+                {"figure": {"src": "assets/release-1.2/mac-4.webp", "width": 1920, "height": 1200, "kind": "wide", "alt": "Mac 版 Status Bar Studio（英文界面）：左侧边栏有 5 张已生成预览的截图，中间并排对比处理前的 7:15 和处理后的 9:41，右侧是编辑控件和导出 PNG 按钮。", "caption": "Mac 版：侧边栏里是一整批截图，中间是并排对比。（示意图为英文界面）"}},
+                {"p": "如果截图本来就放在电脑的项目文件夹里，准备用来上架、做演示或写帮助中心，在 Mac 上处理最顺手。"}
+              ]
+            },
+            {
+              "heading": "中途暂停，以及超过 50 张怎么办",
+              "blocks": [
+                {"p": "Pro 会把批量工作区保存在本机，做到一半可以先放下，之后在同一台设备上接着做。图片和工作区不会在 iPhone 和 Mac 之间自动同步。截图超过 50 张时，分成几批，每批用同样的设置就行。"}
+              ]
+            },
+            {
+              "heading": "什么时候用免费办法就够了",
+              "blocks": [
+                {"ul": [
+                  "**只有几张：**免费的白色或黑色预设（9:41、100% 电量）不限导出次数，五六张图一张一张处理完全没问题，步骤见[怎么把状态栏改成干净的 9:41](guide:clean-status-bar-iphone-screenshot)。",
+                  "**截图是你自己生成的：**如果截图出自 iOS 模拟器，截之前执行一次 `xcrun simctl status_bar booted override --time \"9:41\" --batteryState charged --batteryLevel 100`，之后每张截图的状态栏都是一致的，比事后一张张修要好。"
+                ]},
+                {"p": "批量编辑要解决的，是那些已经存在的截图：同事、测试人员或用户在真机上截的，前后攒了几个星期，每张的时间和电量都不一样。"}
+              ]
+            },
+            {
+              "heading": "需要了解的限制",
+              "blocks": [
+                {"ul": [
+                  "一批最多 50 张，批量编辑需要 Pro。",
+                  "Status Bar Studio 只编辑导入的图片文件，不会改变 iPhone 实时的系统状态栏。",
+                  "保存的工作区只留在创建它的那台设备上。",
+                  "每张截图都须为下表尺寸之一的完整 PNG 或 JPEG。显示缩放、裁剪或调整大小都可能导致尺寸不受支持。"
+                ]},
+                {"devices": true},
+                {"p": "Duo 截图同样支持，具体尺寸见[官网首页](home#devices)（英文）。"}
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "why-9-41",
+      "campaign": "why_941",
+      "locales": {
+        "en": {
+          "title": "Why Apple’s screenshots show 9:41, and how to match it",
+          "metaTitle": "Why Apple screenshots show 9:41, and how to match it",
+          "description": "The 9:41 in Apple’s product images goes back to the 2007 iPhone keynote. The short history, why people copy it, and three ways to get 9:41 in your screenshots.",
+          "card": "The keynote-timing story behind 9:41, and three ways to get the same time in your own screenshots.",
+          "answer": "The usual explanation is that Apple times its keynotes so the big reveal lands about 40 minutes after a 9:00 a.m. start, and sets the clock in the product image to match the time in the room. The first iPhone image showed 9:42 in 2007; 9:41 took over in 2010 and has been the convention since. To match it, set the time in the iOS Simulator before you capture, or fix an existing screenshot afterwards with the free 9:41 preset in Status Bar Studio.",
+          "sections": [
+            {
+              "heading": "Where 9:41 comes from",
+              "blocks": [
+                {"p": "Steve Jobs introduced the first iPhone at Macworld on January 9, 2007. The keynote began at 9:00 a.m., and the phone appeared on the big screen a little over 40 minutes in. The time shown in that first product image was 9:42."},
+                {"p": "The widely repeated explanation, attributed to Scott Forstall, who led iPhone software at Apple, is that the company plans its keynotes so the main reveal lands around the 40-minute mark, and sets the clock in the product image so it is close to the time on the audience’s own watches. With the iPad in January 2010 the time in Apple’s images became 9:41, and it has stayed there since."},
+                {"p": "That account reached the public second-hand, through a developer who asked about it in 2010, so treat the details as a widely reported story and not as an official statement from Apple."}
+              ]
+            },
+            {
+              "heading": "Why everyone else copies it",
+              "blocks": [
+                {"ul": [
+                  "**It is recognisable.** People who look at a lot of app imagery read 9:41 as a sign that the screenshot was prepared on purpose.",
+                  "**It is consistent.** A set of screenshots that all show the same time and a full battery reads as one calm session, not five different afternoons.",
+                  "**Apple’s own tools lean the same way.** A QuickTime Player recording of an iPhone connected to a Mac shows a tidied status bar set to 9:41, and developers routinely set 9:41 in the iOS Simulator."
+                ]},
+                {"p": "It is a convention, not a requirement. The point is simply that a familiar time, full signal and a full battery keep attention on your content."}
+              ]
+            },
+            {
+              "heading": "Three ways to match it",
+              "blocks": [
+                {"p": "**1. Before you capture, in the iOS Simulator.** Free, and the best choice for developers whose screenshots come from the Simulator:"},
+                {"code": "xcrun simctl status_bar booted override --time \"9:41\" --batteryState charged --batteryLevel 100 --wifiBars 3 --cellularBars 4"},
+                {"p": "**2. While recording a real iPhone on a Mac.** Connect the iPhone, start a new movie recording in QuickTime Player and choose the iPhone as the camera. Also free, but the result is a video, not a still."},
+                {"p": "**3. After the fact, on a screenshot you already have.** Import it into Status Bar Studio on iPhone or Mac, choose White or Black, and export. 9:41 with a 100% battery is the free preset, and the export is a new PNG at the original dimensions. The full walkthrough is in [how to get a clean 9:41 status bar](guide:clean-status-bar-iphone-screenshot)."},
+                {"figure": {"src": "assets/release-1.2/iphone-5.webp", "width": 880, "height": 1912, "kind": "phone", "alt": "Export screen in Status Bar Studio on iPhone: a screenshot with a 9:41 status bar, marked Ready, exporting as a PNG at 1,170 × 2,532 original dimensions, with Save to Photos, Save to Files and Share buttons.", "caption": "The free preset exports 9:41 and 100% at the original dimensions."}}
+              ]
+            },
+            {
+              "heading": "When 9:41 is the wrong time",
+              "blocks": [
+                {"p": "Sometimes the time is part of the story: a sunrise alarm, a late-night delivery. Status Bar Studio Pro can set any supported time in 12- or 24-hour format; see [how to change the time and battery](guide:change-time-battery-in-screenshot). If you have a whole set to align, see [cleaning many screenshots at once](guide:clean-many-screenshots-at-once)."}
+              ]
+            },
+            {
+              "heading": "Limits worth knowing",
+              "blocks": [
+                {"ul": [
+                  "Status Bar Studio edits imported image files only. It does not change your iPhone’s live system status bar or capture the screen in the background.",
+                  "The free preset is White or Black at 9:41 and 100% for single screenshots. Other styles, custom time and battery, and batches need Pro.",
+                  "Supported screenshots are full-size PNG or JPEG files in the sizes below. Display Zoom, cropping or resizing can produce unsupported dimensions."
+                ]},
+                {"devices": true},
+                {"p": "Duo screenshots are supported as well; sizes are listed on the [homepage](home#devices)."}
+              ]
+            }
+          ]
+        },
+        "zh-hans": {
+          "title": "为什么苹果官方截图上的时间总是 9:41？怎么做出同样的效果",
+          "metaTitle": "为什么苹果截图的时间都是 9:41？怎么做到同款",
+          "description": "苹果产品图上的 9:41 源自 2007 年第一代 iPhone 发布会。讲讲它的由来、大家为什么都跟着用，以及让自己的截图显示 9:41 的三种办法。",
+          "card": "9:41 背后的发布会时间故事，以及让自己的截图也显示 9:41 的三种办法。",
+          "answer": "流传最广的解释是：苹果会把发布会安排成 9 点开场、大约 40 分钟后亮出重头产品，并让产品图里的时间和现场的实际时间对得上。2007 年第一代 iPhone 的图上是 9:42，2010 年起改成 9:41，一直沿用到现在。想做出同样的效果，可以在截图前用 iOS 模拟器设好时间，也可以事后用 Status Bar Studio 的免费 9:41 预设处理已有的截图。",
+          "sections": [
+            {
+              "heading": "9:41 是怎么来的",
+              "blocks": [
+                {"p": "2007 年 1 月 9 日，乔布斯在 Macworld 大会上发布了第一代 iPhone。那场发布会上午 9 点开始，iPhone 出现在大屏幕上时，已经过去了 40 多分钟。当时那张产品图上显示的时间是 9:42。"},
+                {"p": "广为流传的说法出自当时负责 iPhone 软件的苹果高管斯科特·福斯托（Scott Forstall）：苹果会把发布会的节奏设计成在第 40 分钟左右亮出主角，并让产品图上的时间尽量贴近台下观众手表上的时间。到 2010 年 1 月发布 iPad 时，苹果图片里的时间变成了 9:41，此后一直没再变过。"},
+                {"p": "这个说法是一位开发者在 2010 年当面问到之后转述出来的，属于二手信息。把它当作一个被广泛报道的故事就好，它并不是苹果的官方声明。"}
+              ]
+            },
+            {
+              "heading": "为什么大家都跟着用",
+              "blocks": [
+                {"ul": [
+                  "**一眼就认得出。**看惯了 App 宣传图的人，看到 9:41 就知道这张截图是认真准备过的。",
+                  "**统一。**一组截图都是同一个时间、满格电量，看起来像一次从容的操作，而不是东拼西凑的几个下午。",
+                  "**苹果自己的工具也是这个习惯。**把 iPhone 连到 Mac 上用 QuickTime Player 录屏，画面里的状态栏会被整理成 9:41；开发者在 iOS 模拟器里通常也设成 9:41。"
+                ]},
+                {"p": "这只是约定俗成，不是硬性要求。说到底，一个熟悉的时间加上满格信号和满电，能让读者把注意力放在内容上。"}
+              ]
+            },
+            {
+              "heading": "做出同样效果的三种办法",
+              "blocks": [
+                {"p": "**1. 截图之前，在 iOS 模拟器里设好。**免费；如果你是开发者，截图本来就出自模拟器，这是最好的办法："},
+                {"code": "xcrun simctl status_bar booted override --time \"9:41\" --batteryState charged --batteryLevel 100 --wifiBars 3 --cellularBars 4"},
+                {"p": "**2. 在 Mac 上录制真机画面。**把 iPhone 连到 Mac，在 QuickTime Player 里新建影片录制，把摄像头选成这台 iPhone。同样免费，不过得到的是视频，不是静态图。"},
+                {"p": "**3. 事后处理已经截好的图。**把截图导入 iPhone 或 Mac 上的 Status Bar Studio，选白色或黑色，导出。9:41 加 100% 电量就是免费预设，导出的是一张原始尺寸的新 PNG。完整步骤见[怎么把状态栏改成干净的 9:41](guide:clean-status-bar-iphone-screenshot)。"},
+                {"figure": {"src": "assets/release-1.2/iphone-5.webp", "width": 880, "height": 1912, "kind": "phone", "alt": "iPhone 上 Status Bar Studio 的导出页面（英文界面）：截图的状态栏显示 9:41，状态为就绪，将以 1170 × 2532 的原始尺寸导出为 PNG，下方是保存到照片、保存到文件和分享按钮。", "caption": "免费预设按原始尺寸导出 9:41、100% 电量的状态栏。（示意图为英文界面）"}}
+              ]
+            },
+            {
+              "heading": "9:41 不合适的时候",
+              "blocks": [
+                {"p": "有时候时间本身就是内容的一部分：清晨的闹钟、深夜的外卖。Status Bar Studio Pro 可以设置支持范围内的任意时间，12 或 24 小时制都行，详见[怎么修改截图里的时间和电量](guide:change-time-battery-in-screenshot)。如果要统一一整组截图，请看[一次整理多张截图](guide:clean-many-screenshots-at-once)。"}
+              ]
+            },
+            {
+              "heading": "需要了解的限制",
+              "blocks": [
+                {"ul": [
+                  "Status Bar Studio 只编辑导入的图片文件，不会改变 iPhone 实时的系统状态栏，也不会在后台截屏。",
+                  "免费预设是单张截图的白色或黑色状态栏（9:41、100% 电量）。其他样式、自定义时间和电量、批量编辑需要 Pro。",
+                  "支持下表尺寸的完整 PNG 或 JPEG 截图。显示缩放、裁剪或调整大小都可能导致尺寸不受支持。"
+                ]},
+                {"devices": true},
+                {"p": "Duo 截图同样支持，具体尺寸见[官网首页](home#devices)（英文）。"}
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

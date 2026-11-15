@@ -55,3 +55,79 @@ its current handoff/docs index.
 The replaced August artwork remains in Git history; unused copies were removed
 from the published tree. The current app icon was resized only, without changing
 its artwork.
+
+## Search guides — November 15, 2026
+
+Four how-to guides, in English and Simplified Chinese, plus one guides index per
+language (10 generated pages). The homepage and privacy page remain English only.
+
+| Guide | English | 简体中文 |
+| --- | --- | --- |
+| Clean 9:41 status bar on an existing screenshot | `guides/clean-status-bar-iphone-screenshot/` | `zh-hans/guides/clean-status-bar-iphone-screenshot/` |
+| Change the time and battery shown | `guides/change-time-battery-in-screenshot/` | `zh-hans/guides/change-time-battery-in-screenshot/` |
+| Many screenshots at once, iPhone or Mac | `guides/clean-many-screenshots-at-once/` | `zh-hans/guides/clean-many-screenshots-at-once/` |
+| Why Apple screenshots show 9:41 | `guides/why-9-41/` | `zh-hans/guides/why-9-41/` |
+
+- `content/guides.json` is the only place guide copy lives: locale strings, the
+  supported-size table, each guide's title, description, answer and sections, the
+  dates, and the sitemap dates of the two hand-written pages.
+- `scripts/build-guides.py` (Python 3 standard library) renders the guide pages and
+  `sitemap.xml`, and writes the homepage `SoftwareApplication` JSON-LD. The HTML is
+  committed, so hosting stays buildless. A second run changes nothing.
+- `scripts/check-site.py` checks every HTML page: local links, fragments and assets,
+  one `<h1>`, title, description, canonical, JSON-LD, hreflang reciprocity, sitemap
+  count, and campaign parameters on App Store links.
+- `guides.css` holds the article layout and is loaded by guide pages only. Guide
+  pages load no JavaScript.
+
+```sh
+python3 scripts/build-guides.py
+python3 scripts/check-site.py
+```
+
+Content rules for guides: product facts come only from the approved App Store
+descriptions and this site's existing copy and media; no prices; no competitor names;
+free alternatives (Simulator `simctl status_bar`, QuickTime recording, retaking the
+screenshot) are stated plainly; images are existing files under `assets/`, referenced
+as they are. The Chinese pages reuse the English-interface media and say so.
+
+### Moving to a custom domain
+
+`BASE_URL` at the top of `scripts/build-guides.py` is the single origin constant.
+Change that one line (no trailing slash) and rebuild: guide canonicals, hreflang,
+Open Graph URLs, JSON-LD and `sitemap.xml` follow, and the script also rewrites the
+canonical, `og:url` and `og:image` of `index.html` and `privacy/index.html`. With the
+current value those two files are left byte-identical. Page-to-page links are
+relative, so they work both under the github.io project path and at a domain root.
+Not covered by the constant: the `CNAME` file, DNS, the privacy URL stored in App
+Store Connect, and the sentence on the privacy page that names GitHub Pages.
+
+### Open items
+
+- **Campaign provider token is unverified.** Download links now use App Store campaign
+  links (`pt=128765534`, `ct=website_home_20261115` on the homepage,
+  `ct=website_guide_<slug>_20261115` on guides). The `pt` value was copied from the
+  owner's other site and has not been confirmed for this app in App Store Connect
+  (Analytics → Campaigns). Until it is confirmed, do not assume website downloads are
+  attributed. The value lives in `CAMPAIGN_PT` in the build script and in the five
+  homepage links.
+- The Mac link keeps `?platform=mac` and appends the same `pt`/`ct`. Whether Apple
+  attributes a campaign on that URL form has not been tested.
+- The privacy page was not edited and still carries an untagged App Store link. Its
+  sentence “This website has no forms, cookies, analytics, advertising, remote fonts,
+  or third-party tracking scripts.” is still literally true (the site sets, stores and
+  sends nothing), but it does not mention that download links now carry a campaign
+  label that Apple reports back in aggregate. Proposed replacement, pending owner
+  approval, together with a new “Last updated” date: “This website has no forms,
+  cookies, analytics scripts, advertising, remote fonts, or third-party tracking
+  scripts. App Store links on this website include a campaign label naming the page
+  they are on (for example, “website_home”), so that Apple can show us aggregate
+  counts of App Store visits and downloads that came from this website. The label
+  contains no information about you.”
+- `robots.txt` and `llms.txt` are deferred until the site has its own domain. Crawlers
+  read `robots.txt` only at the host root, and this site lives at the
+  `/StatusBarStudioCom/` project path of `peterjiajunzhang.github.io`, so a file here
+  would have no effect. For the same reason `sitemap.xml` has to be submitted by hand
+  in Search Console or Bing Webmaster Tools; it cannot be announced through robots.txt.
+- Nothing in this section has been published. Indexing, rankings and downloads are
+  not claimed.

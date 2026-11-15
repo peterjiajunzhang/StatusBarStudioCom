@@ -1,5 +1,75 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://peterjiajunzhang.github.io/StatusBarStudioCom/</loc><lastmod>2026-11-12</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://peterjiajunzhang.github.io/StatusBarStudioCom/</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://peterjiajunzhang.github.io/StatusBarStudioCom/privacy/</loc><lastmod>2026-11-12</lastmod></url>
+  <url>
+    <loc>https://peterjiajunzhang.github.io/StatusBarStudioCom/guides/</loc>
+    <lastmod>2026-11-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://peterjiajunzhang.github.io/StatusBarStudioCom/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://peterjiajunzhang.github.io/StatusBarStudioCom/zh-hans/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://peterjiajunzhang.github.io/StatusBarStudioCom/guides/"/>
+  </url>
+  <url>
+    <loc>https://peterjiajunzhang.github.io/StatusBarStudioCom/guides/clean-status-bar-iphone-screenshot/</loc>
+    <lastmod>2026-11-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://peterjiajunzhang.github.io/StatusBarStudioCom/guides/clean-status-bar-iphone-screenshot/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://peterjiajunzhang.github.io/StatusBarStudioCom/zh-hans/guides/clean-status-bar-iphone-screenshot/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://peterjiajunzhang.github.io/StatusBarStudioCom/guides/clean-status-bar-iphone-screenshot/"/>
+  </url>
+  <url>
+    <loc>https://peterjiajunzhang.github.io/StatusBarStudioCom/guides/change-time-battery-in-screenshot/</loc>
+    <lastmod>2026-11-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://peterjiajunzhang.github.io/StatusBarStudioCom/guides/change-time-battery-in-screenshot/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://peterjiajunzhang.github.io/StatusBarStudioCom/zh-hans/guides/change-time-battery-in-screenshot/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://peterjiajunzhang.github.io/StatusBarStudioCom/guides/change-time-battery-in-screenshot/"/>
+  </url>
+  <url>
+    <loc>https://peterjiajunzhang.github.io/StatusBarStudioCom/guides/clean-many-screenshots-at-once/</loc>
+    <lastmod>2026-11-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://peterjiajunzhang.github.io/StatusBarStudioCom/guides/clean-many-screenshots-at-once/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://peterjiajunzhang.github.io/StatusBarStudioCom/zh-hans/guides/clean-many-screenshots-at-once/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://peterjiajunzhang.github.io/StatusBarStudioCom/guides/clean-many-screenshots-at-once/"/>
+  </url>
+  <url>
+    <loc>https://peterjiajunzhang.github.io/StatusBarStudioCom/guides/why-9-41/</loc>
+    <lastmod>2026-11-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://peterjiajunzhang.github.io/StatusBarStudioCom/guides/why-9-41/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://peterjiajunzhang.github.io/StatusBarStudioCom/zh-hans/guides/why-9-41/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://peterjiajunzhang.github.io/StatusBarStudioCom/guides/why-9-41/"/>
+  </url>
+  <url>
+    <loc>https://peterjiajunzhang.github.io/StatusBarStudioCom/zh-hans/guides/</loc>
+    <lastmod>2026-11-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://peterjiajunzhang.github.io/StatusBarStudioCom/guides/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://peterjiajunzhang.github.io/StatusBarStudioCom/zh-hans/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://peterjiajunzhang.github.io/StatusBarStudioCom/guides/"/>
+  </url>
+  <url>
+    <loc>https://peterjiajunzhang.github.io/StatusBarStudioCom/zh-hans/guides/clean-status-bar-iphone-screenshot/</loc>
+    <lastmod>2026-11-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://peterjiajunzhang.github.io/StatusBarStudioCom/guides/clean-status-bar-iphone-screenshot/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://peterjiajunzhang.github.io/StatusBarStudioCom/zh-hans/guides/clean-status-bar-iphone-screenshot/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://peterjiajunzhang.github.io/StatusBarStudioCom/guides/clean-status-bar-iphone-screenshot/"/>
+  </url>
+  <url>
+    <loc>https://peterjiajunzhang.github.io/StatusBarStudioCom/zh-hans/guides/change-time-battery-in-screenshot/</loc>
+    <lastmod>2026-11-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://peterjiajunzhang.github.io/StatusBarStudioCom/guides/change-time-battery-in-screenshot/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://peterjiajunzhang.github.io/StatusBarStudioCom/zh-hans/guides/change-time-battery-in-screenshot/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://peterjiajunzhang.github.io/StatusBarStudioCom/guides/change-time-battery-in-screenshot/"/>
+  </url>
+  <url>
+    <loc>https://peterjiajunzhang.github.io/StatusBarStudioCom/zh-hans/guides/clean-many-screenshots-at-once/</loc>
+    <lastmod>2026-11-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://peterjiajunzhang.github.io/StatusBarStudioCom/guides/clean-many-screenshots-at-once/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://peterjiajunzhang.github.io/StatusBarStudioCom/zh-hans/guides/clean-many-screenshots-at-once/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://peterjiajunzhang.github.io/StatusBarStudioCom/guides/clean-many-screenshots-at-once/"/>
+  </url>
+  <url>
+    <loc>https://peterjiajunzhang.github.io/StatusBarStudioCom/zh-hans/guides/why-9-41/</loc>
+    <lastmod>2026-11-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://peterjiajunzhang.github.io/StatusBarStudioCom/guides/why-9-41/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://peterjiajunzhang.github.io/StatusBarStudioCom/zh-hans/guides/why-9-41/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://peterjiajunzhang.github.io/StatusBarStudioCom/guides/why-9-41/"/>
+  </url>
 </urlset>
