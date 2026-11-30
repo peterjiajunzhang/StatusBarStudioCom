@@ -284,5 +284,101 @@
     "Website copies are resized/encoded only. App source images and movie masters unchanged.",
     "iPhone/Mac source PNG checksums match prior ASC readback; Duo sources match frozen R31 gates.",
     "Website contains no analytics SDK or analytics collector; app collection remains disabled."
-  ]
+  ],
+  "narratedWalkthrough": {
+    "episode": "012",
+    "versionShown": "1.2.2 (28)",
+    "durationSeconds": 28,
+    "sources": "Approved, narrated 1080p masters and original thumbnails from the Loop Apps channel release. Original-size media is unchanged. Caption text and timing are retained from the approved SRT; the web copy uses WebVTT.",
+    "variants": {
+      "en-US": {
+        "page": "watch/",
+        "media": "assets/walkthrough/en-us/film.mp4",
+        "sha256": "2b44e16e393b17896ef42b5437fd0aecc4bb8534989c503cd695d138bb4d4550",
+        "poster": "assets/walkthrough/en-us/cover.jpg",
+        "posterSHA256": "3785177cb34cad1cb827aa6b4fe764c797ff00218d215d51ea67ca6fb50e9c90",
+        "captions": "assets/walkthrough/en-us/captions.vtt",
+        "captionsSHA256": "95f1030e07bc3889150c1268185ae986c473b5e0747ad3bc1c608dc9d29d138d",
+        "sourceSrtSHA256": "beda47bfc438489377620bab77b413552fb89c45e9c86c732a484cc363dea73e",
+        "cueCount": 8
+      },
+      "zh-CN": {
+        "page": "watch/zh-cn/",
+        "media": "assets/walkthrough/zh-cn/film.mp4",
+        "sha256": "acf7646505bc564a8896d1a8e4a4e2c0b255f045c97721d333f83534853c4846",
+        "poster": "assets/walkthrough/zh-cn/cover.jpg",
+        "posterSHA256": "368dd73b566a4d9f548c23c9470a89edc658528e392bd386d062ad07ed255d80",
+        "captions": "assets/walkthrough/zh-cn/captions.vtt",
+        "captionsSHA256": "2fcd144cfcf89bab96d7a14bb5026d26d873ab56417cad081bcf082af1c50395",
+        "sourceSrtSHA256": "73d18765e49ae583f00f74f847120dfc46dbe4e4c9dd58b5fa0c0cc04559917c",
+        "cueCount": 8
+      },
+      "es-ES": {
+        "page": "watch/es-es/",
+        "media": "assets/walkthrough/es-es/film.mp4",
+        "sha256": "e56649da6abcadef96dab592b8b90cf2a5b7f9fae872427a9ef5eb3d5870c1fa",
+        "poster": "assets/walkthrough/es-es/cover.jpg",
+        "posterSHA256": "2c4aad890064a5ba8b4682f7ba6f0407a65741f23141273d5b2ea40c427a098b",
+        "captions": "assets/walkthrough/es-es/captions.vtt",
+        "captionsSHA256": "eace486edc560040c83f85bfea227178582632ec19ff06f5367efba9b6a89094",
+        "sourceSrtSHA256": "46b709efa3cd814eed441db3badbd5b28582e33f85c73a06c33005000ef656d6",
+        "cueCount": 8
+      },
+      "fr-FR": {
+        "page": "watch/fr-fr/",
+        "media": "assets/walkthrough/fr-fr/film.mp4",
+        "sha256": "45673d7b3865034c1754d7885ecb6ff538d71c3c0c13d2dd17d9d85538eb731d",
+        "poster": "assets/walkthrough/fr-fr/cover.jpg",
+        "posterSHA256": "b8abd807616c1a599ac1b3e141038eb9bc3cf0ff132ead3df962adb901c38bc5",
+        "captions": "assets/walkthrough/fr-fr/captions.vtt",
+        "captionsSHA256": "a371635a3167c5d700d26b1111078de57bfc5d11435bbb155be449374a3228f7",
+        "sourceSrtSHA256": "2c19b595dc55de37eb3eff161b9108f94a1ffbb2d9a823b72f8d158aff5eddb1",
+        "cueCount": 8
+      },
+      "de-DE": {
+        "page": "watch/de-de/",
+        "media": "assets/walkthrough/de-de/film.mp4",
+        "sha256": "f091d063a98e4074ad2be736a122ad730cd77c2c9865387465731627ed3642ad",
+        "poster": "assets/walkthrough/de-de/cover.jpg",
+        "posterSHA256": "d3e85ef2280740f9ac9d912c784a3a75eb445167cfaeaef674ebbd1de4668749",
+        "captions": "assets/walkthrough/de-de/captions.vtt",
+        "captionsSHA256": "147bef2a042162f94269c4b836d0c05c46ea99912c0d8e41e45c511f855effb7",
+        "sourceSrtSHA256": "e85d8dbd00c63a0984e22ec108cca64760163e34f2449ae90969583babb97fa0",
+        "cueCount": 8
+      },
+      "ja-JP": {
+        "page": "watch/ja-jp/",
+        "media": "assets/walkthrough/ja-jp/film.mp4",
+        "sha256": "0a44ebe4eebece63437d8ada86341e43a8ef8bae5cb8373fec491adb7fc6acfc",
+        "poster": "assets/walkthrough/ja-jp/cover.jpg",
+        "posterSHA256": "2e439b8e80c25cff9c9623c908f3cf6bae69891bd44c7e4b9469a911acce6a99",
+        "captions": "assets/walkthrough/ja-jp/captions.vtt",
+        "captionsSHA256": "1fabdcf96d57a4c100889611e19723fb93fe76cd3bd5b3f48be91b4e70ee95d6",
+        "sourceSrtSHA256": "531bf90676827de8320c01c224bcda0a49d902bf0aafd175492921cd24b9b97a",
+        "cueCount": 8
+      },
+      "zh-TW": {
+        "page": "watch/zh-tw/",
+        "media": "assets/walkthrough/zh-tw/film.mp4",
+        "sha256": "44f1bc0aa3a60a962ed5e0754ffa3f25d9126ad8265443a690b149875ad40127",
+        "poster": "assets/walkthrough/zh-tw/cover.jpg",
+        "posterSHA256": "2e7af335102cdeed132f5afbffaef03e45f5ef33d743ea1820a8585b5b88fcaa",
+        "captions": "assets/walkthrough/zh-tw/captions.vtt",
+        "captionsSHA256": "76d38bc55f1852627d6a9440422f2111f7c6ea10ffc9b4a4756ddf8bb58a6008",
+        "sourceSrtSHA256": "683628ba27dca20ac289e805a8ba659ef7745eac5779bbbff1e199a975223665",
+        "cueCount": 8
+      },
+      "ko-KR": {
+        "page": "watch/ko-kr/",
+        "media": "assets/walkthrough/ko-kr/film.mp4",
+        "sha256": "99180ce1975856efac3b80c5b2af2f1d771a56615c7a5dbc4c0142237d66d2d0",
+        "poster": "assets/walkthrough/ko-kr/cover.jpg",
+        "posterSHA256": "5a0f6953a1cd24e67a39b82142d8d3c8bf695298bdacf1c525b6c29d1d194c6c",
+        "captions": "assets/walkthrough/ko-kr/captions.vtt",
+        "captionsSHA256": "680a7dcec902ef571060202de7171d31430dc21237100a1f298ebd24f671497a",
+        "sourceSrtSHA256": "1bc0538a22e8137e9dc60a369ee70cab520eb95ba5556b570b49c4a49328c3f0",
+        "cueCount": 8
+      }
+    }
+  }
 }

@@ -13,6 +13,7 @@ from html import escape, unescape
 from pathlib import Path
 import json
 import re
+from video_walkthrough import render_walkthroughs
 
 # The one place the public origin lives. For a custom domain, change this line
 # (no trailing slash) and run the script again.
@@ -87,6 +88,8 @@ def link_target(target, page):
         return rel(page) + fragment, False
     if name == 'guides':
         return rel(page, guide_path(page['locale'])), False
+    if name == 'video':
+        return rel(page, 'watch/zh-cn/' if page['locale'] == 'zh-hans' else 'watch/'), False
     if name == 'privacy':
         return rel(page, 'privacy/'), False
     if name.startswith('guide:'):
@@ -428,7 +431,7 @@ def sync_static_page(file_path, site_path, app_ld=False):
 
 # ---------- sitemap ----------
 
-def build_sitemap(pages):
+def build_sitemap(pages, videos):
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
            'xmlns:xhtml="http://www.w3.org/1999/xhtml">']
@@ -444,6 +447,8 @@ def build_sitemap(pages):
         out.append('    <xhtml:link rel="alternate" hreflang="x-default" href="%s"/>' % abs_url(
             page['alternates'][DEFAULT_LOCALE]))
         out.append('  </url>')
+    for video in videos:
+        out.append('  <url><loc>%s</loc><lastmod>%s</lastmod></url>' % (abs_url(video['path']), video['date']))
     out.append('</urlset>')
     write('sitemap.xml', '\n'.join(out) + '\n')
 
@@ -473,9 +478,10 @@ def main():
         pages += [render_guide(guide, locale_key) for guide in GUIDES]
     sync_static_page('index.html', '', app_ld=True)
     sync_static_page('privacy/index.html', 'privacy/')
-    build_sitemap(pages)
+    videos = render_walkthroughs(ROOT, BASE_URL, CAMPAIGN_PT)
+    build_sitemap(pages, videos)
     print('Rendered %d guide pages (%d guides x %d languages + %d indexes); sitemap lists %d URLs. BASE_URL=%s' % (
-        len(pages), len(GUIDES), len(LOCALES), len(LOCALES), len(pages) + len(CONTENT['staticPages']), BASE_URL))
+        len(pages), len(GUIDES), len(LOCALES), len(LOCALES), len(pages) + len(CONTENT['staticPages']) + len(videos), BASE_URL))
 
 
 if __name__ == '__main__':

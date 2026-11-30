@@ -1,0 +1,117 @@
+{
+  "date": "2026-11-29",
+  "versions": {
+    "en-US": {
+      "name": "English",
+      "page": "watch/",
+      "title": "How to Clean Up the Status Bar in an iPhone Screenshot",
+      "summary": "A 31% battery becomes a full battery at 9:41. Use the free White preset, compare the same iPhone screenshot, and save a new, original-size PNG.",
+      "languageLabel": "Audio language",
+      "iphoneLabel": "Get the iPhone app",
+      "macLabel": "Get the Mac app",
+      "downloadLabel": "Download video",
+      "store": {
+        "iphone": "https://apps.apple.com/us/app/id6801398367?platform=iphone",
+        "mac": "https://apps.apple.com/us/app/id6801398367?platform=mac"
+      }
+    },
+    "zh-CN": {
+      "name": "普通话 · 简体中文",
+      "page": "watch/zh-cn/",
+      "title": "截图里的低电量，能一键整理成满格吗？",
+      "summary": "截图里的电量只剩 31%？用免费白色样式调成 9:41 和满电，对照同一张截图，再把原尺寸 PNG 存到照片。",
+      "languageLabel": "旁白语言",
+      "iphoneLabel": "下载 iPhone 版",
+      "macLabel": "下载 Mac 版",
+      "downloadLabel": "下载视频",
+      "store": {
+        "iphone": "https://apps.apple.com/cn/app/id6801398367?platform=iphone",
+        "mac": "https://apps.apple.com/cn/app/id6801398367?platform=mac"
+      }
+    },
+    "es-ES": {
+      "name": "Español",
+      "page": "watch/es-es/",
+      "title": "Cómo limpiar la barra de estado de una captura de iPhone",
+      "summary": "Usa el estilo Blanco gratuito para que la captura muestre las 9:41 y la batería llena. Compara las dos versiones y guarda el PNG a tamaño original.",
+      "languageLabel": "Idioma del audio",
+      "iphoneLabel": "Descargar para iPhone",
+      "macLabel": "Descargar para Mac",
+      "downloadLabel": "Descargar el vídeo",
+      "store": {
+        "iphone": "https://apps.apple.com/es/app/id6801398367?platform=iphone",
+        "mac": "https://apps.apple.com/es/app/id6801398367?platform=mac"
+      }
+    },
+    "fr-FR": {
+      "name": "Français",
+      "page": "watch/fr-fr/",
+      "title": "Comment nettoyer la barre d’état d’une capture d’écran d’iPhone",
+      "summary": "Passe de 31 % à une batterie pleine et à 9:41 avec le style Blanc gratuit. Compare les deux versions et enregistre le PNG à sa taille d’origine.",
+      "languageLabel": "Langue de la vidéo",
+      "iphoneLabel": "Télécharger pour iPhone",
+      "macLabel": "Télécharger pour Mac",
+      "downloadLabel": "Télécharger la vidéo",
+      "store": {
+        "iphone": "https://apps.apple.com/fr/app/id6801398367?platform=iphone",
+        "mac": "https://apps.apple.com/fr/app/id6801398367?platform=mac"
+      }
+    },
+    "de-DE": {
+      "name": "Deutsch",
+      "page": "watch/de-de/",
+      "title": "Die Statusleiste in einem iPhone-Screenshot aufräumen",
+      "summary": "Mit dem kostenlosen weißen Stil werden aus 31 % Akku ein voller Akku und 9:41 Uhr. Vergleiche das Ergebnis und sichere das PNG in Originalgröße.",
+      "languageLabel": "Audiosprache",
+      "iphoneLabel": "Für iPhone laden",
+      "macLabel": "Für Mac laden",
+      "downloadLabel": "Video herunterladen",
+      "store": {
+        "iphone": "https://apps.apple.com/de/app/id6801398367?platform=iphone",
+        "mac": "https://apps.apple.com/de/app/id6801398367?platform=mac"
+      }
+    },
+    "ja-JP": {
+      "name": "日本語",
+      "page": "watch/ja-jp/",
+      "title": "iPhoneのスクショに残った電池残量を整える方法",
+      "summary": "バッテリー残量31％のスクショを、無料の白スタイルで9:41・満充電の表示に。元画像と見比べて、元のサイズのPNGを「写真」に保存します。",
+      "languageLabel": "音声の言語",
+      "iphoneLabel": "iPhone版をダウンロード",
+      "macLabel": "Mac版をダウンロード",
+      "downloadLabel": "動画をダウンロード",
+      "store": {
+        "iphone": "https://apps.apple.com/jp/app/id6801398367?platform=iphone",
+        "mac": "https://apps.apple.com/jp/app/id6801398367?platform=mac"
+      }
+    },
+    "zh-TW": {
+      "name": "國語 · 繁體中文",
+      "page": "watch/zh-tw/",
+      "title": "iPhone 截圖電量太低？把狀態列整理成 9:41 和滿格電量",
+      "summary": "截圖只剩 31% 電量？使用免費的白色樣式，把狀態列整理成 9:41 和滿格電量，與原圖對照，再將原尺寸 PNG 儲存到照片。",
+      "languageLabel": "旁白語言",
+      "iphoneLabel": "下載 iPhone 版",
+      "macLabel": "下載 Mac 版",
+      "downloadLabel": "下載影片",
+      "store": {
+        "iphone": "https://apps.apple.com/tw/app/id6801398367?platform=iphone",
+        "mac": "https://apps.apple.com/tw/app/id6801398367?platform=mac"
+      }
+    },
+    "ko-KR": {
+      "name": "한국어",
+      "page": "watch/ko-kr/",
+      "title": "아이폰 스크린샷의 상태 막대를 깔끔하게 정리하는 방법",
+      "summary": "무료 흰색 스타일로 스크린샷의 배터리 잔량 31%를 가득 찬 배터리와 9:41 표시로 바꿔 보세요. 원본과 비교한 다음 원래 크기의 PNG로 저장하세요.",
+      "languageLabel": "음성 언어",
+      "iphoneLabel": "iPhone용 다운로드",
+      "macLabel": "Mac용 다운로드",
+      "downloadLabel": "동영상 다운로드",
+      "store": {
+        "iphone": "https://apps.apple.com/kr/app/id6801398367?platform=iphone",
+        "mac": "https://apps.apple.com/kr/app/id6801398367?platform=mac"
+      }
+    }
+  }
+}

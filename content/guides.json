@@ -99,7 +99,7 @@
           "metaTitle": "How to get a clean 9:41 status bar on an iPhone screenshot",
           "description": "Already took the screenshot? Fix its status bar afterwards: 9:41, full battery, tidy signal and Wi-Fi, same pixel size. Steps, free alternatives and limits.",
           "card": "Fix the status bar of a real-device screenshot without retaking it: the free White or Black 9:41 preset, step by step.",
-          "answer": "You do not have to retake it. Import the screenshot into Status Bar Studio on iPhone or Mac, choose the free White or Black preset, and export a new PNG whose status bar shows 9:41 and a 100% battery. Only the status bar area is edited; everything below it, and the image’s pixel dimensions, stay exactly as they were.",
+          "answer": "You do not have to retake it. Import the screenshot into Status Bar Studio on iPhone or Mac, choose the free White or Black preset, and export a new PNG whose status bar shows 9:41 and a 100% battery. Only the status bar area is edited; everything below it, and the image’s pixel dimensions, stay exactly as they were. [Watch the 28-second iPhone walkthrough](video).",
           "sections": [
             {
               "heading": "What makes a status bar look messy",
@@ -169,7 +169,7 @@
           "metaTitle": "iPhone 截图状态栏怎么改成干净的 9:41（不用重截）",
           "description": "截图已经截好了？不用重截，事后把状态栏改成 9:41、满电、信号和 Wi-Fi 整齐，图片尺寸不变。附步骤、免费替代方案和使用限制。",
           "card": "真机截图不用重截：用免费的白色或黑色 9:41 预设，一步步把状态栏整理干净。",
-          "answer": "不用重新截图。把截图导入 Status Bar Studio（iPhone 或 Mac 都行），选免费的白色或黑色预设，再导出一张新的 PNG，状态栏就是 9:41、电量 100%。改动只发生在状态栏区域，下方的画面和图片的像素尺寸都保持原样。",
+          "answer": "不用重新截图。把截图导入 Status Bar Studio（iPhone 或 Mac 都行），选免费的白色或黑色预设，再导出一张新的 PNG，状态栏就是 9:41、电量 100%。改动只发生在状态栏区域，下方的画面和图片的像素尺寸都保持原样。 [观看 28 秒普通话操作演示](video)。",
           "sections": [
             {
               "heading": "状态栏为什么会显得乱",

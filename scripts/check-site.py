@@ -21,6 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 BASE_URL = re.search(r"^BASE_URL = '([^']+)'", (ROOT / 'scripts/build-guides.py').read_text(encoding='utf-8'),
                      re.M).group(1)
 CAMPAIGN_EXEMPT = {'privacy/index.html'}
+VIDEO_LANGUAGES = set(json.loads((ROOT / 'content/status-bar-video.json').read_text(encoding='utf-8'))['versions'])
 errors = []
 
 
@@ -148,7 +149,10 @@ for file, page in pages.items():
     name = file.relative_to(ROOT).as_posix()
     if not page.alternates:
         continue
-    if set(page.alternates) != {'en', 'zh-Hans', 'x-default'}:
+    expected = {'en', 'zh-Hans', 'x-default'}
+    if name.startswith('watch/'):
+        expected = VIDEO_LANGUAGES | {'x-default'}
+    if set(page.alternates) != expected:
         fail('%s: hreflang set is %s' % (name, sorted(page.alternates)))
     if page.canonical not in page.alternates.values():
         fail('%s: hreflang alternates do not include the page itself' % name)

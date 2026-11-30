@@ -7,7 +7,7 @@ Public site: https://peterjiajunzhang.github.io/StatusBarStudioCom/
 The iOS and native Mac versions were read back from App Store Connect as
 `READY_FOR_SALE` / `READY_FOR_DISTRIBUTION`, both downloadable. Website product
 copy is based on those live English descriptions and the approved 1.2.0 media.
-This is an English website; the app itself supports eight languages.
+The homepage is in English. The narrated walkthrough and the app support eight languages.
 
 - Duo inner/outer displays and portrait/landscape screenshot layouts; keep-original
   and review behavior for absent/uncertain status bars.
@@ -131,3 +131,7 @@ Store Connect, and the sentence on the privacy page that names GitHub Pages.
   in Search Console or Bing Webmaster Tools; it cannot be announced through robots.txt.
 - Nothing in this section has been published. Indexing, rankings and downloads are
   not claimed.
+
+## Narrated status-bar walkthrough
+
+The homepage and the English and Simplified Chinese single-screenshot guides link to the 28-second walkthrough. The English page is at `watch/`, and Mandarin Chinese is at `watch/zh-cn/`. Every language has a direct static page, an original narrated MP4 and poster, and a matching optional WebVTT caption track. The language switch works without JavaScript. Edit localized copy in `content/status-bar-video.json` and run the existing build and site check.
